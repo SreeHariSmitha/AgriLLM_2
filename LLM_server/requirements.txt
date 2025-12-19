@@ -1,0 +1,14 @@
+fastapi 
+uvicorn 
+sentence-transformers 
+transformers 
+torch 
+tf-keras 
+tensorflow
+fastapi-cors
+groq
+nltk
+google-generativeai
+deep_translator
+langdetect
+python-dotenv

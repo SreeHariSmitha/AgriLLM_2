@@ -1,0 +1,8 @@
+/venv
+/models
+/__pycache__
+final.db
+./tools
+*.env
+LLM_server/.env
+*.ipynb_checkpoints

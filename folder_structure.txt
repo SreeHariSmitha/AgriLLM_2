@@ -1,0 +1,74 @@
+AgriLLM/
+│
+├── backend/
+│   ├── controllers/
+│   │   ├── ConversationController.js
+│   │   ├── LoginSignupController.js
+│   │   ├── MessageController.js
+│   │
+│   ├── middleware/
+│   │   ├── authenticateToken.js
+│   │
+│   ├── models/
+│   │   ├── Conversation.js
+│   │   ├── Message.js
+│   │   ├── User.js
+│   │
+│   ├── routes/
+│   │   ├── api.js
+│   │
+│   ├── db.js
+│   ├── index.js
+│
+│
+├── chatbot/   (React Frontend)
+│   ├── public/
+│   │   ├── index.html
+│   │   └── favicon.ico
+│   │
+│   ├── src/
+│   │   ├── images/
+│   │   │   ├── 10.jpg
+│   │   │   ├── chat.jpg
+│   │   │   ├── chatHistory.jpg
+│   │   │
+│   │   ├── cssStyles/
+│   │   │   ├── Button.css
+│   │   │   ├── IpCSS.css
+│   │   │
+│   │   ├── components/
+│   │   │   ├── Footer.js
+│   │   │   ├── LandingNavbar.js
+│   │   │
+│   │   ├── screens/
+│   │   │   ├── Chat.js
+│   │   │   ├── ChatInitial.js
+│   │   │   ├── LandingPage.js
+│   │   │   ├── Login.js
+│   │   │   ├── SignUp.js
+│   │   │
+│   │   ├── App.js
+│   │   ├── index.js
+│   │
+│   ├── package.json
+│   ├── tailwind.config.js
+│   ├── postcss.config.js
+│
+│
+├── LLM_server/
+│   ├── env/                # Python virtual environment
+│   │
+│   ├── main.py             # API + RAG/LLM Pipeline
+│   ├── final.db
+│   │
+│   ├── tools/
+│   │   ├── gpt2.ipynb
+│   │   ├── llama3.ipynb
+│   │   ├── saveModelBert.py
+│   │   ├── saveModelGpt2.py
+│   │   ├── test.ipynb
+│   │
+│   ├── requirements.txt
+│
+├── README.md
+└── .gitignore

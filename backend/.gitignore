@@ -1,0 +1,50 @@
+# -----------------------------
+# Node Modules
+# -----------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+.env
+.env.local
+.env.development
+.env.production
+
+# Sensitive keys
+*.pem
+*.key
+
+# -----------------------------
+# Logs
+# -----------------------------
+logs/
+*.log
+log.txt
+debug.log
+
+# -----------------------------
+# OS / Editor Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+.idea/
+
+# -----------------------------
+# Build / Cache
+# -----------------------------
+dist/
+build/
+.cache/
+.tmp/
+
+# -----------------------------
+# Uploaded Files (If any)
+# -----------------------------
+uploads/
+public/uploads/
